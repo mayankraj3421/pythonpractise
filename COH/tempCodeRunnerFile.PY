@@ -1,0 +1,1 @@
+std2=Newstudent("mayank",4,"b")
